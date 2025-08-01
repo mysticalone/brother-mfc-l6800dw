@@ -1,0 +1,10 @@
+--- temp/opt/brother/Printers/MFCL6800DW/cupswrapper/lpdwrapper	2020-01-29 00:26:29.000000000 -0700
++++ temp/opt/brother/Printers/MFCL6800DW/cupswrapper/lpdwrapper	2025-07-02 12:26:55.748123874 -0700
+@@ -94,6 +94,7 @@
+ 
+ my $PRINTER=$basedir;
+ $PRINTER =~ s/^\/opt\/.*\/Printers\///g;
++$PRINTER =~ s/^\/usr\/.*\/brother\///g;
+ $PRINTER =~ s/\/cupswrapper.*$//g;
+ $PRINTER =~ s/\///g;
+ 

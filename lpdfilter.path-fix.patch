@@ -1,0 +1,12 @@
+--- temp/opt/brother/Printers/MFCL6800DW/lpd/lpdfilter	2025-07-02 13:46:33.000000000 -0700
++++ temp/opt/brother/Printers/MFCL6800DW/lpd/lpdfilter	2025-08-01 11:21:54.953966782 -0700
+@@ -51,7 +51,9 @@
+ $basedir =~ s/\/lpd\/.*$//g;
+ 
+ my $PRINTER=$basedir;
++
+ $PRINTER =~ s/^\/opt\/.*\/Printers\///g;
++$PRINTER =~ s/^\/usr\/.*\/brother\///g;
+ $PRINTER =~ s/\/lpd\/.*$//g;
+ $PRINTER =~ s/\///g;
+ 
