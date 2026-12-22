@@ -8,10 +8,10 @@ pkgname="brother-${_brotherl}"
 pkgver=3.5.1
 pkgrel=1
 pkgdesc="LPR and CUPS driver for the Brother ${_brotheru} printer"
-arch=("i686" "x86_64")
+arch=("x86_64")
 url="https://support.brother.com/g/b/producttop.aspx?c=us&lang=en&prod=mfcl6800dw_us"
 license=('LicenseRef-brother')
-depends=('cups' 'ghostscript' 'psutils' 'a2ps' 'sed' 'grep' 'avahi')
+depends=('cups' 'ghostscript' 'psutils' 'a2ps' 'sed' 'grep' 'avahi' 'perl')
 depends_x86_64=('lib32-glibc')
 optdepends=('brscan4: scanner support')
 
